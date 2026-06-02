@@ -1,7 +1,7 @@
 import requests
 
 def get_response(prompt):
-    data = {"model": "llama3.2", "prompt": prompt, "stream": False}
+    data = {"model": "llama3.2", "prompt": prompt, "stream": True}
     return requests.post("http://localhost:11434/api/generate", json=data).json()["response"]
 
 while True:
